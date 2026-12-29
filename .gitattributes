@@ -1,0 +1,9 @@
+# 统一换行符：文本文件自动识别，gradlew 在 macOS/Linux 必须保持 LF
+* text=auto
+gradlew text eol=lf
+*.bat text eol=crlf
+*.sh text eol=lf
+*.jar binary
+*.webp binary
+*.png binary
+*.apk binary
