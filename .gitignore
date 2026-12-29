@@ -1,0 +1,27 @@
+# ===== 构建输出 =====
+build/
+/app/build/
+.gradle/
+.kotlin/
+/captures/
+*.apk
+*.aab
+
+# ===== 本机配置（含本机 SDK 路径，绝不入库）=====
+local.properties
+
+# ===== 签名文件与密码（绝不入库！）=====
+keystore/
+*.jks
+*.keystore
+gradle.properties.bak
+*.private.properties
+
+# ===== IDE =====
+*.iml
+.idea/
+.DS_Store
+
+# ===== 原生/外部构建 =====
+.externalNativeBuild/
+.cxx/
