@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App 在手机上显示的名字 -->
+    <string name="app_name">月月</string>
+
+    <!-- 底部「说明」入口 -->
+    <string name="help_entry">说明</string>
+
+    <!-- 信息行左边「回到当日」按钮 -->
+    <string name="btn_today">回到当日</string>
+
+    <!-- 信息行右边「下次经期」：有预测时显示日期，没有时显示引导文字 -->
+    <string name="next_period_fmt">下次经期 %1$d月%2$d日</string>
+    <string name="next_period_empty">记录满两段经期后显示预测</string>
+
+    <!-- 点「说明」后弹出的文字 -->
+    <string name="help_title">说明</string>
+    <string name="help_ok">知道了</string>
+
+    <string name="help_how_to_use">【怎么用】\n在月视图里点某一天，这一天会变成粉色，表示是经期；点错了再点一下就恢复。今天的日子是灰色软块加粉色描边。左右滑动可以切换月份，在年视图里左右滑动可以切换年份。点日历下面的「回到当日」或顶部的年月，都可以回到今天。</string>
+
+    <string name="help_prediction">【灰蓝色的日期是怎么算的】\n记录满两段经期后，日历上会显示半透明灰蓝色的预测日期，日历下方也会直接写出下次经期的日子。算法是：用最近 6 段经期的数据，取它们之间的平均间隔，从最近一段经期的第一天往后推同样的天数，作为下次经期的开始日；预测的天数取这几段经期的平均天数。粉色日期中间断开不超过 2 天的，算作同一段经期。</string>
+
+    <string name="help_notice">【请注意】\n预测日期只是根据你过去的记录做的估算，不是准确的日期。压力、生病、作息变化、药物等都会让周期提前或推后。它不能用来避孕，也不能作为看病的依据，身体不舒服请及时就医。</string>
+
+    <string name="help_privacy">【隐私】\n所有记录只保存在这部手机里，这个应用不联网，也不会把数据传到任何地方。卸载应用或清除应用数据后，记录会丢失。</string>
+</resources>

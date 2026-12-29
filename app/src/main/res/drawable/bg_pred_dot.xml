@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 信息行右侧「下次经期」前面的小圆点，颜色与日历里预测日的珍珠灰蓝一致 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="#FFC5CEE4" />
+</shape>

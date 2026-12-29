@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 界面配色：奶油白果冻风（V1.1 改版）。
+         注意：日历内部（软块、数字）的颜色画在 CalendarView.kt 的常量里，两处是同一套色板，改色时必须同步。 -->
+    <!-- 窗口背景：奶油白 -->
+    <color name="cream">#FFF7F1E8</color>
+    <!-- 普通日期软块 / 星期胶囊：奶白 -->
+    <color name="block">#FFFEFBF5</color>
+    <!-- 主要文字 / 日期数字：深棕 -->
+    <color name="brown">#FF5D4037</color>
+    <!-- 次要文字（信息行）：浅棕 -->
+    <color name="brown_light">#FF8D6E63</color>
+    <!-- 顶部切换箭头：焦糖色 -->
+    <color name="caramel">#FFD9A066</color>
+    <!-- 经期：粉色果冻 -->
+    <color name="pink">#FFF4A9BA</color>
+    <!-- 今天恰逢经期时的描边：深粉 -->
+    <color name="pink_deep">#FFE57D97</color>
+    <!-- 今天软块：暖灰 -->
+    <color name="today_gray">#FFE3DED4</color>
+    <!-- 预测：珍珠灰蓝（半透明） -->
+    <color name="predict">#B8C5CEE4</color>
+    <!-- 月/年选中胶囊：粉 -->
+    <color name="tab_pink">#FFF48FB1</color>
+    <!-- 托盘等处用到的白 -->
+    <color name="white">#FFFFFFFF</color>
+</resources>

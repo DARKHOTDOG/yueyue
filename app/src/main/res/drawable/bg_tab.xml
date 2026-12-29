@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 底部「月 / 年」按钮被选中时的粉色果冻胶囊底色 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/tab_pink" />
+    <corners android:radius="19dp" />
+</shape>
